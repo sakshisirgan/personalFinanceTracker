@@ -1,0 +1,29 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:Segoe UI,sans-serif; }
+body { background:#f4f6f9; color:#333; }
+
+.container { width:90%; max-width:1000px; margin:2rem auto; background:#fff; padding:2rem; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08);}
+.container h1 { text-align:center; margin-bottom:2rem; color:#2c3e50; }
+
+form { display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:2rem; background:#f8f9fa; padding:1rem; border-radius:10px; }
+form input, form select { padding:0.6rem; border:1px solid #ccc; border-radius:8px; flex:1 1 200px; font-size:0.95rem; }
+form button { padding:0.6rem 1.2rem; background:#4caf50; border:none; border-radius:8px; color:#fff; font-weight:600; cursor:pointer; transition:0.2s; }
+form button:hover { background:#45a049; }
+
+ul { list-style:none; margin-top:1rem; }
+ul li { background:#fff; padding:0.8rem 1rem; margin-bottom:0.6rem; border-radius:8px; display:flex; justify-content:space-between; align-items:center; border-left:5px solid #4caf50; box-shadow:0 2px 6px rgba(0,0,0,0.05);}
+ul li.expense { border-left:5px solid #f44336; }
+ul li div button { margin-left:0.3rem; padding:0.3rem 0.6rem; border:none; border-radius:6px; cursor:pointer; }
+ul li div button:hover { opacity:0.8; }
+ul li div button:nth-child(1) { background:#2196f3; color:#fff; } /* Edit */
+ul li div button:nth-child(2) { background:#f44336; color:#fff; } /* Delete */
+
+.edit-form { display:flex; gap:0.5rem; flex-wrap:wrap; }
+.edit-form input, .edit-form select { padding:0.4rem; flex:1 1 100px; }
+.edit-form button { padding:0.3rem 0.6rem; }
+
+h3 { margin:1rem 0 0.5rem; color:#2c3e50; }
+span { display:inline-block; margin:0.3rem; padding:0.3rem 0.7rem; background:#e0e0e0; border-radius:20px; font-size:0.9rem; }
+
+.dashboard { margin-top:2rem; text-align:center; }
+.dashboard h2, .dashboard h3 { margin-bottom:1rem; color:#2c3e50; }
+.dashboard canvas { max-width:400px; margin:0 auto 2rem; }
